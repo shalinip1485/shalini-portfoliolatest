@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Shalini - Portfolio",
     description: "Portfolio website for Shalini - shalinip.tech",
     icons: {
-        icon: '/favicon.ico',
+        icon: '/assets/images/shalini-img.svg',
     },
 };
 

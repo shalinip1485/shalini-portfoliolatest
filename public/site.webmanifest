@@ -1,0 +1,20 @@
+{
+  "name": "Shalini P - Frontend Developer",
+  "short_name": "Shalini P",
+  "description": "Frontend Developer specializing in React, Next.js, TypeScript, and modern web technologies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#07BEB8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/images/shalini-img.svg",
+      "sizes": "16x16 32x32 48x48 64x128 256x256",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["business", "productivity", "technology"],
+  "lang": "en",
+  "dir": "ltr"
+}
